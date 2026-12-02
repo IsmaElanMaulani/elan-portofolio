@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ismaelan.vercel.app/sitemap.xml
+Sitemap: https://elan-portofolio.vercel.app/sitemap.xml
